@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Greedy TSP Approximator</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div id="app-container">
+        <header>
+            <h1>🌍 Dynamic Greedy TSP Approximator</h1>
+            <p>Calculations run automatically after the 3rd city is added. Distance in **Kilometers (km)**.</p>
+        </header>
+
+        <div id="controls">
+            <input type="text" id="cityName" placeholder="City Name">
+            <input type="number" id="coordLat" placeholder="Latitude (-90 to +90)">
+            <input type="number" id="coordLon" placeholder="Longitude (-180 to +180)">
+            
+            <button onclick="addCity()">Add City</button>
+            <button onclick="clearCities()">Clear Map</button>
+        </div>
+
+        <div id="main-content">
+            <canvas id="tspCanvas" width="900" height="500"></canvas> 
+            
+            <div id="results-panel">
+                <h2>Cities List</h2>
+                <ul id="cityList"></ul>
+                <hr>
+                <h2>Results (Greedy NN)</h2>
+                <p>Total Distance: <span id="nnDistance">--</span></p>
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
